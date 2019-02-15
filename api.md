@@ -4,13 +4,29 @@ Welcome to the NSRR API v1 overview. The API references NSRR_TOKEN which is avai
 
 ## Datasets
 
-List first 12 public datasets.
+### List Datasets
+
+This endpoint retrieves datasets.
+
+### HTTP Request
+
+`GET https://sleepdata.org/datasets.json`
+
+### Query Parameters
+
+Parameter | Default | Description
+----------|---------|------------
+page | 1 | Increment over successive requests to retrieve all datasets. A request that return `[]` or a number of datasets less than 12 indicates the last page.
+auth_token | nil | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
+
+
+List first page of public datasets.
 
 ```shell
 curl -i https://sleepdata.org/datasets.json
 ```
 
-List second set of 12 public datasets.
+List second page of public datasets.
 ```shell
 curl -i https://sleepdata.org/datasets.json?page=2
 ```
@@ -47,16 +63,4 @@ The above command returns JSON structured like this:
    },
 ]
 ```
-This endpoint retrieves datasets.
-
-### HTTP Request
-
-`GET https://sleepdata.org/datasets.json`
-
-### Query Parameters
-
-Parameter | Default | Description
-----------|---------|------------
-page | 1 | Increment over successive requests to retrieve all datasets. A request that return `[]` or a number of datasets less than 12 indicates the last page.
-auth_token | nil | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
 
