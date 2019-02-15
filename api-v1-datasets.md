@@ -254,7 +254,7 @@ Download the publicly available `CHANGELOG.md`.
 curl -O https://sleepdata.org/datasets/shhs/files/m/curl/datasets/CHANGELOG.md
 
 md5 CHANGELOG.md
-MD5 (CHANGELOG.md) = 957b641adee965dc4192a99ba02b327e
+MD5 (CHANGELOG.md) = 1432504de974e712e1cd7d99038bdfd5
 ```
 
 The above command downloads `CHANGELOG.md` to the present working directory.
