@@ -15,7 +15,7 @@ This endpoint retrieves datasets.
 
 Parameter | Default | Description
 ----------|---------|------------
-auth_token | nil | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
+auth_token | `null` | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
 page | 1 | Increment over successive requests to retrieve all datasets. A request that return `[]` or a number of datasets less than 12 indicates the last page.
 
 List first page of public datasets.
@@ -74,7 +74,7 @@ This endpoint retrieves a specific dataset.
 
 Parameter | Default | Description
 ----------|---------|------------
-auth_token | nil | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
+auth_token | `null` | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
 SLUG | 1 | The SLUG of the dataset to retrieve.
 
 ### Curl Example
