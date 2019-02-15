@@ -36,7 +36,7 @@ curl -i https://sleepdata.org/api/v1/datasets.json?page=2
 Get public and private datasets.
 
 ```shell
-curl -i https://sleepdata.org/api/v1/datasets.json?auth_token=NSRR_TOKEN
+curl -i https://sleepdata.org/api/v1/datasets.json?auth_token=<AUTH_TOKEN>
 ```
 
 The above commands return JSON structured like this:
@@ -262,7 +262,7 @@ The above command downloads `CHANGELOG.md` to the present working directory.
 Download a file that requires an approved data request.
 
 ```shell
-curl -O https://sleepdata.org/datasets/shhs/files/a/AUTH_TOKEN/m/curl/datasets/archive/0.13.1/shhs1-dataset-0.13.0.csv
+curl -O https://sleepdata.org/datasets/shhs/files/a/<AUTH_TOKEN>/m/curl/datasets/archive/0.13.1/shhs1-dataset-0.13.0.csv
 
 md5 shhs1-dataset-0.13.0.csv
 MD5 (shhs1-dataset-0.13.0.csv) = 212cf854c1e04ce6d75cb6580917e3a9
