@@ -84,6 +84,7 @@ curl -i https://sleepdata.org/datasets/shhs.json
 ```
 The above command returns JSON structured like this:
 
+```json
 {  
    "name":"Sleep Heart Health Study",
    "description":"The Sleep Heart Health Study (SHHS) is...",
@@ -93,3 +94,4 @@ The above command returns JSON structured like this:
    "updated_at":"2018-10-16T10:29:30.916-04:00",
    "creator":"remomueller"
 }
+```
