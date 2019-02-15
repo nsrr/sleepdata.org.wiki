@@ -225,3 +225,43 @@ The above command returns JSON structured like this:
    ...
 ]
 ```
+
+## Download a File
+
+This endpoint downloads a specific file.
+
+### HTTP Request
+
+`GET https://sleepdata.org/datasets/<SLUG>/files/((a/<AUTH_TOKEN>)/m/<MEDIUM>)/<PATH>`
+
+### Query Parameters
+
+Parameter | Default | Description
+----------|---------|------------
+auth_token | `null` | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
+medium | `null` | Specify the tool being used to download the file.
+slug | `null` | The dataset slug.
+path | `null` | The path to the file to download.
+
+
+### Curl Example
+
+Download the publicly available `CHANGELOG.md`.
+
+```shell
+curl -O https://sleepdata.org/datasets/shhs/files/m/curl/datasets/CHANGELOG.md
+
+md5 CHANGELOG.md
+MD5 (CHANGELOG.md) = 957b641adee965dc4192a99ba02b327e
+```
+
+The above command downloads `CHANGELOG.md` to the present working directory.
+
+Download a file that requires an approved data request.
+
+```shell
+curl -O https://sleepdata.org/datasets/shhs/files/a/AUTH_TOKEN/m/curl/datasets/archive/0.13.1/shhs1-dataset-0.13.0.csv
+
+md5 shhs1-dataset-0.13.0.csv
+MD5 (shhs1-dataset-0.13.0.csv) = 212cf854c1e04ce6d75cb6580917e3a9
+```
