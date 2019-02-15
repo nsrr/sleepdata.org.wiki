@@ -2,6 +2,8 @@
 
 - [Get All Datasets](#get-all-datasets)
 - [Get Dataset](#get-dataset)
+- [List Files in Folder](#list-files-in-folder)
+- [Download a File](#download-a-file)
 
 ## Get All Datasets
 
@@ -92,7 +94,7 @@ The above command returns JSON structured like this:
 }
 ```
 
-## Get All Dataset Files in Folder
+## List Files in Folder
 
 This endpoint retrieves dataset files in a folder. NOTE: This endpoint does not recursively retrieve files, it only gets files that are immediate children in the specified folder.
 
