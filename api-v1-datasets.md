@@ -9,58 +9,53 @@ This endpoint retrieves datasets.
 
 ### HTTP Request
 
-`GET https://sleepdata.org/datasets.json`
+`GET https://sleepdata.org/api/v1/datasets.json`
 
 ### Query Parameters
 
 Parameter | Default | Description
 ----------|---------|------------
 auth_token | `null` | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
-page | 1 | Increment over successive requests to retrieve all datasets. A request that return `[]` or a number of datasets less than 12 indicates the last page.
+page | 1 | Increment over successive requests to retrieve all datasets. A request that return `[]` or a number of datasets less than 18 indicates the last page.
 
 ### Curl Examples
 
 Get the first page of public datasets.
 
 ```shell
-curl -i https://sleepdata.org/datasets.json
+curl -i https://sleepdata.org/api/v1/datasets.json
 ```
 
 Get the second page of public datasets.
 ```shell
-curl -i https://sleepdata.org/datasets.json?page=2
+curl -i https://sleepdata.org/api/v1/datasets.json?page=2
 ```
 
 Get public and private datasets.
 
 ```shell
-curl -i https://sleepdata.org/datasets.json?auth_token=NSRR_TOKEN
+curl -i https://sleepdata.org/api/v1/datasets.json?auth_token=NSRR_TOKEN
 ```
 
 The above commands return JSON structured like this:
 
 ```json
-[
+[  
    {  
       "name":"Sleep Heart Health Study",
-      "description":"The Sleep Heart Health Study (SHHS) is...",
       "slug":"shhs",
-      "released":true,
       "created_at":"2013-10-23T13:40:01.590-04:00",
       "updated_at":"2018-10-16T10:29:30.916-04:00",
-      "creator":"remomueller",
       "path":"/datasets/shhs.json"
    },
    {  
-      "name":"Childhood Adenotonsillectomy Trial",
-      "description":"The CHAT is...",
-      "slug":"chat",
-      "released":true,
-      "created_at":"2013-10-31T11:46:21.675-04:00",
-      "updated_at":"2018-10-16T10:29:52.632-04:00",
-      "creator":"remomueller",
-      "path":"/datasets/chat.json"
+      "name":"Study of Osteoporotic Fractures",
+      "slug":"sof",
+      "created_at":"2014-07-11T16:54:42.819-04:00",
+      "updated_at":"2018-10-16T10:31:06.912-04:00",
+      "path":"/datasets/sof.json"
    },
+   ...
 ]
 ```
 
