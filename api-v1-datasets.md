@@ -65,7 +65,7 @@ This endpoint retrieves a specific dataset.
 
 ### HTTP Request
 
-`GET https://sleepdata.org/datasets/<SLUG>.json`
+`GET https://sleepdata.org/api/v1/datasets/<SLUG>.json`
 
 ### Query Parameters
 
@@ -79,7 +79,7 @@ SLUG | 1 | The SLUG of the dataset to retrieve.
 Get the SHHS dataset.
 
 ```shell
-curl -i https://sleepdata.org/datasets/shhs.json
+curl -i https://sleepdata.org/api/v1/datasets/shhs.json
 ```
 The above command returns JSON structured like this:
 
