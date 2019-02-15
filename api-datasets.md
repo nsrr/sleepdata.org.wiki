@@ -1,0 +1,62 @@
+## Datasets
+
+### List Datasets
+
+This endpoint retrieves datasets.
+
+### HTTP Request
+
+`GET https://sleepdata.org/datasets.json`
+
+### Query Parameters
+
+Parameter | Default | Description
+----------|---------|------------
+page | 1 | Increment over successive requests to retrieve all datasets. A request that return `[]` or a number of datasets less than 12 indicates the last page.
+auth_token | nil | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
+
+
+List first page of public datasets.
+
+```shell
+curl -i https://sleepdata.org/datasets.json
+```
+
+List second page of public datasets.
+```shell
+curl -i https://sleepdata.org/datasets.json?page=2
+```
+
+List public and private datasets.
+
+```shell
+curl -i https://sleepdata.org/datasets.json?auth_token=NSRR_TOKEN
+```
+
+The above command returns JSON structured like this:
+
+```json
+[
+   {  
+      "name":"Sleep Heart Health Study",
+      "description":"The Sleep Heart Health Study (SHHS) is...",
+      "slug":"shhs",
+      "released":true,
+      "created_at":"2013-10-23T13:40:01.590-04:00",
+      "updated_at":"2018-10-16T10:29:30.916-04:00",
+      "creator":"remomueller",
+      "path":"/datasets/shhs.json"
+   },
+   {  
+      "name":"Childhood Adenotonsillectomy Trial",
+      "description":"The CHAT is...",
+      "slug":"chat",
+      "released":true,
+      "created_at":"2013-10-31T11:46:21.675-04:00",
+      "updated_at":"2018-10-16T10:29:52.632-04:00",
+      "creator":"remomueller",
+      "path":"/datasets/chat.json"
+   },
+]
+```
+
