@@ -20,18 +20,18 @@ page | 1 | Increment over successive requests to retrieve all datasets. A reques
 
 ### Curl Examples
 
-List first page of public datasets.
+Get the first page of public datasets.
 
 ```shell
 curl -i https://sleepdata.org/datasets.json
 ```
 
-List second page of public datasets.
+Get the second page of public datasets.
 ```shell
 curl -i https://sleepdata.org/datasets.json?page=2
 ```
 
-List public and private datasets.
+Get public and private datasets.
 
 ```shell
 curl -i https://sleepdata.org/datasets.json?auth_token=NSRR_TOKEN
