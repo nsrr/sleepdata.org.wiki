@@ -37,7 +37,7 @@ Get public and private datasets.
 curl -i https://sleepdata.org/datasets.json?auth_token=NSRR_TOKEN
 ```
 
-The above command returns JSON structured like this:
+The above commands return JSON structured like this:
 
 ```json
 [
