@@ -1,8 +1,7 @@
 # Datasets API
 
-[Get All Datasets](#get-all-datasets)
-[Get Dataset](#get-dataset)
-
+- [Get All Datasets](#get-all-datasets)
+- [Get Dataset](#get-dataset)
 
 ## Get All Datasets
 
