@@ -56,6 +56,7 @@ This endpoint retrieves datasets.
 ### Query Parameters
 
 Parameter | Default | Description
+----------|---------|------------
 page | 1 | Increment over successive requests to retrieve all datasets. A request that return `[]` or a number of datasets less than 10 indicates the last page.
 auth_token | nil | (Optional) Include to access private datasets, using token found at https://sleepdata.org/token.
 
